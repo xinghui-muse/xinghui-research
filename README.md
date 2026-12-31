@@ -6,7 +6,7 @@
 
 ## 论文
 
-- [先接话，后核验：长期个人 Agent 的快慢双系统协议](papers/dual-system/paper.md)（初稿，实验为预注册式设计，尚无结果）
+- [先接话，后核验：长期个人 Agent 的快慢双系统与决策门协议](papers/dual-system/paper.md)（初稿，实验为预注册式设计，尚无结果）
   - [大纲](papers/dual-system/outline.md)：定位、主张、相关工作划界、实验骨架、审稿攻击点与防御
 
 ## 相关项目

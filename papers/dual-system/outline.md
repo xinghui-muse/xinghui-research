@@ -10,8 +10,8 @@
 
 ## 候选标题
 
-- 《先接话，后核验：长期个人 Agent 的快慢双系统协议》
-- "Speak First, Verify in Public: A Dual-System Protocol for Long-Term Personal Agents"
+- 《先接话，后核验：长期个人 Agent 的快慢双系统与决策门协议》
+- "Speak First, Verify in Public: A Dual-System Protocol with an Independent Decision Gate for Long-Term Personal Agents"
 - 《「我以为我知道」与「我知道」：发言与核验的时序分配》
 
 ## 核心主张（四条，每条须有实验对应）
